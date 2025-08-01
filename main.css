@@ -1,0 +1,664 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    position: fixed;
+}
+
+nav>ul>li:hover {
+    transition: all 0.1s;
+    text-decoration: underline rgb(0, 217, 255) 3px;
+}
+
+.first {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.233), rgba(0, 0, 0, 0.89)), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyXqomS28ZK6agNKSNH48ZjR3-K-nTLPJcn2EnwJcKAo1sNEUEi8RSnGkvXAgiiDH2aQs&usqp=CAU);
+    background-size: cover;
+}
+
+.logo {
+    width: 200px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.first>nav>svg{
+    display: none;
+    width: 40px;
+    position: absolute;
+    margin-left: 30px;
+}
+
+.first>nav>ul>li>a {
+    font-family: "Open Sans", sans-serif;
+    color: #fff;
+    text-decoration: none;
+}
+
+.first>nav>ul {
+    position: absolute;
+    display: flex;
+    gap: 30px;
+    width: 500px;
+    margin-left: 870px;
+    margin-top: -200px;
+}
+
+.fer>p {
+    width: 800px;
+    margin-top: 300px;
+    margin-left: 300px;
+    position: absolute;
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+}
+
+.fer>p:hover {
+    transition: all 0.1s;
+    text-decoration: underline aqua;
+}
+
+.first>nav>ul>li {
+    list-style: none;
+}
+
+.second {
+    color: #fff;
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.61)), url(https://gateauto.ru/upload/resize_cache/iblock/e79/678_423_2/hoo7ahhvpwqw8y91nxqrzi04x6xfab1e.jpg);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+}
+
+.second>button {
+    width: 200px;
+    height: 48px;
+    margin-top: 400px;
+    margin-top: 450px;
+    color: #fff;
+    background-color: transparent;
+    font-family: "Open Sans", sans-serif;
+    border: 1px solid;
+    border-radius: 20px;
+    margin-left: 500px;
+    position: absolute;
+}
+
+.second>button:hover {
+    transition: all 0.1s;
+    background-color: red;
+    border-radius: 20px 0px 20px 20px;
+}
+
+.second>button:nth-child(2) {
+    margin-left: 710px;
+}
+
+.second>p {
+    width: 1000px;
+    margin-left: 200px;
+    margin-top: 330px;
+}
+
+.car {
+    color: #fff;
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0)), url(https://static.tildacdn.com/tild3035-3039-4136-b836-323530366430/bmwland-bmw-5-series.jpg);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 300px;
+    color: #fff;
+    background: linear-gradient(rgba(0, 0, 0, 0.397), rgba(0, 0, 0, 0.274), ) url(https://bmw.scene7.com/is/image/BMW/M3-CS_LP-xxxl?wid=3000&hei=3000);
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+}
+
+.card {
+    background: url(https://bmw.scene7.com/is/image/BMW/M3-CS_LP-xxxl?wid=3000&hei=3000);
+    background-position: center;
+    background-size: cover;
+}
+
+.card-main {
+    width: 100%;
+    height: 75%;
+    border: 1px solid rgba(0, 0, 255, 0);
+}
+
+.card-footer {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-footer>button {
+    margin: 10px;
+    border: 1px solid;
+    width: 150px;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: #fff;
+}
+
+.card-footer>button:first-child:hover {
+    transition: all 0.5s;
+    background-color: red;
+    border-top-left-radius: 0px;
+}
+
+.card-footer>button:last-child:hover {
+    transition: all 0.5s;
+    background-color: blue;
+    border-top-right-radius: 0px;
+}
+
+.bmww {
+    color: #fff;
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.541)), url(https://toprank.jp/magazine/wp-content/uploads/2024/08/b24ff83462525986068d8d24267d7ec9-10.jpg);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.cantiner {
+    width: 900px;
+    display: flex;
+    backdrop-filter: blur(6px) saturate(200%);
+    -webkit-backdrop-filter: blur(6px) saturate(200%);
+    background-color: rgba(250, 250, 250, 0.233);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 32px 0 rgba(31, 42, 196, 0.37);
+    border-radius: 15px;
+    height: 80%;
+}
+
+.ong-sayt {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    border-radius: 15px 0px 0px 15px;
+}
+
+.ong-sayt>img {
+    width: 430px;
+    margin-left: -10px;
+}
+
+.chap-sayt {
+    width: 50%;
+    height: 100%;
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 0px 15px 15px 0px;
+}
+
+.chap-sayt>button {
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 1px solid;
+    border-bottom: 1px;
+    border-top: 1px;
+    border-left: 1px;
+    border-right: 1px;
+    background-color: rgb(0, 0, 255);
+    color: #fff;
+}
+
+.chap-sayt>button:hover {
+    transition: all .5s;
+    background-color: rgba(0, 0, 255, 0.658);
+}
+
+.der {
+    display: flex;
+    gap: 20px;
+}
+
+.grem {
+    color: #fff;
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.541)), url(https://www.cnet.com/a/img/resize/aba2df33773981f3839663c9a3feca05b28638d8/hub/2022/08/27/b852c3ed-2cd0-4b12-abb5-789fa818797b/2023-bmw-x7-003.jpg?auto=webp&width=1200);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.M {
+    width: 300px;
+    border: 1px solid #fff;
+    height: 180px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAEefdZLOuA8I1jOXVgij_MY-vBRspMv-VY7vsffYpvIYA8nRc1cYzuL2rZQ0SfGwlHoA&usqp=CAU);
+    background-size: cover;
+    border-radius: 10px;
+    color: black;
+}
+
+.M:hover {
+    box-shadow: 0px 0px 30px 10px blue;
+    transition: all 0.5s;
+}
+
+.X {
+    width: 300px;
+    border: 1px solid #fff;
+    background: url(https://www.autoclub.it/wp-content/uploads/2023/05/1.png);
+    background-size: cover;
+    color: black;
+    border-radius: 10px;
+    height: 180px;
+}
+
+.X:hover {
+    box-shadow: 0px 0px 30px 10px blue;
+    transition: all 0.5s;
+}
+
+.i {
+    width: 300px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV9zKMv_bEqTED3aPCCXIevsK09vfSL74vFnP1upYKOY-GhzsxuobP5HEnQ-MX7OiWhio&usqp=CAU);
+    border-radius: 10px;
+    color: black;
+    background-size: cover;
+    border: 1px solid #fff;
+    height: 180px;
+}
+
+.i:hover {
+    box-shadow: 0px 0px 30px 10px blue;
+    transition: all 0.5s;
+}
+
+.xm{
+    display: none;
+}
+
+.login {
+    color: #fff;
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.541)), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_qyp5EFHYgu5HTNK21aTj363uMWZAk_clMA&s);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.f1 {
+    display: grid;
+    gap: 20px;
+    position: absolute;
+}
+
+.pass>input {
+    border-radius: 5px;
+    width: 400px;
+    border: 1px solid #fff;
+    padding-left: 20px;
+    height: 40px;
+}
+
+.word>input {
+    border-radius: 5px;
+    padding-left: 20px;
+    width: 400px;
+    height: 40px;
+    border: 1px solid #fff;
+}
+
+.google>a {
+    display: flex;
+    width: 180px;
+    height: 50px;
+    align-items: center;
+    font-size: 15px;
+    border-radius: 10px;
+    color: #fff;
+    text-decoration: none;
+    background-color: transparent;
+    padding-left: 34px;
+    border: 1px solid #fff;
+}
+
+.google>a>img {
+    width: 20px;
+    margin-left: -25px;
+    position: absolute;
+    height: 20px;
+}
+
+.google>a:hover {
+    background-color: #fff;
+    color: black;
+    transition: 0.5s;
+    box-shadow: 0px 0px 30px 1px red;
+}
+
+
+.face>a {
+    display: flex;
+    width: 180px;
+    height: 50px;
+    align-items: center;
+    font-size: 12px;
+    border-radius: 10px;
+    color: #fff;
+    text-decoration: none;
+    background-color: transparent;
+    padding-left: 34px;
+    border: 1px solid #fff;
+}
+
+.face>a>img {
+    width: 25px;
+    margin-left: -25px;
+    position: absolute;
+    height: 20px;
+}
+
+.face>a:hover {
+    background-color: #fff;
+    color: black;
+    transition: 0.5s;
+    box-shadow: 0px 0px 30px 1px blue;
+}
+
+.po {
+    display: flex;
+    gap: 40px;
+}
+
+.tugaw {
+    height: 200px;
+    width: 100%;
+    position: absolute;
+    color: #fff;
+    background-color: rgb(46, 42, 66);
+}
+
+.foot>a>svg {
+    color: #fff;
+    width: 20px;
+}
+
+.foot>a {
+    color: #fff;
+    display: flex;
+    gap: 10px;
+    margin-left: 30px;
+    margin-top: 110px;
+    font-family: "Open Sans", sans-serif;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.tgme>a {
+    color: #fff;
+    display: flex;
+    gap: 10px;
+    margin-left: 30px;
+    margin-top: 20px;
+    font-family: "Open Sans", sans-serif;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.tgme>a>svg {
+    color: #fff;
+    width: 20px;
+}
+
+.lac>a{
+     color: #fff;
+    display: flex;
+    gap: 10px;
+    margin-left: 30px;
+    margin-top: -100px;
+    font-family: "Open Sans", sans-serif;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.lac>a>svg{
+    color: #fff;
+    width: 20px;
+}
+
+.tel>a{
+    color: #fff;
+    display: flex;
+    gap: 10px;
+    margin-left: 30px;
+    margin-top: -60px;
+    font-family: "Open Sans", sans-serif;
+    text-decoration: none;
+    font-size: 16px
+}
+
+.tel>a>svg{
+    color: #fff;
+    width: 20px;
+}
+
+
+
+.about{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: -30px;
+    margin-left: 600px;
+    width: 400px;
+    color: #fff;    
+    font-family: "Open Sans", sans-serif;
+}
+
+.about>a{
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+    margin-left: 900px;
+    margin-top: 140px;
+    position: absolute;
+}
+
+@media (max-width: 430px){
+    .logo{
+        width: 70px;
+        margin-left: 5px;
+        margin-top: 5px;
+    }
+
+    nav>ul>li>a{
+        display: none;
+    }
+
+    nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .first>nav>svg{
+        width: 30px;
+        margin-top: 50px;
+        color: #fff;
+    }
+
+    .first {
+    width: 430px;
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.233), rgba(0, 0, 0, 0.89)), url(https://i.pinimg.com/736x/14/d6/ad/14d6ad063eedf775600e383460f9a9c9.jpg);
+    background-size: cover;
+}
+
+.fer>p{
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    width: 300px;
+    color: #fff;
+    margin-left: -130px;
+}
+
+.best{
+    display: flex;
+    justify-content: center;
+    margin-top: -130px;
+    margin-left: 200px;
+    position: absolute;
+}
+
+.second{
+    color: #fff;
+    width: 430px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.61)), url(https://i.pinimg.com/originals/ea/4c/a9/ea4ca9f3a789acdb20aa047c69159bb2.jpg);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+}
+
+.second>p{
+    width: 330px;
+    font-size: 15px;
+    margin-top: -0px;
+    margin-left: 40px;
+}
+
+.second>button{
+    width: 140px;
+    display: none;
+    margin-left: -140px;
+    margin-top: 30px;
+    height: 40px;
+}
+
+.car{
+    color: #fff;
+    width: 430px;
+    display: flex;
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0)), url(https://avatars.mds.yandex.net/i?id=563b203f6816b7aa83d3d43f784e48e16b459a26-10414162-images-thumbs&n=13);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.bmww{
+    color: #fff;
+    width: 430px;
+    display: flex;
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.541)), url(https://toprank.jp/magazine/wp-content/uploads/2024/08/b24ff83462525986068d8d24267d7ec9-10.jpg);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.cantiner {
+    width: 300px;
+    display: flex;
+    backdrop-filter: blur(6px) saturate(200%);
+    -webkit-backdrop-filter: blur(6px) saturate(200%);
+    background-color: rgba(250, 250, 250, 0.233);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 32px 0 rgba(31, 42, 196, 0.37);
+    border-radius: 15px;
+    height: 80%;
+}
+
+.ong-sayt>img {
+    width: 250px;
+    margin-left: 140px;
+    opacity: 55%;
+}
+
+.chap-sayt {
+    width: 50%;
+    height: 100%;
+    color: #fff;
+    position: absolute;
+    font-size: 10px;
+    margin-left: 80px;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 0px 15px 15px 0px;
+}
+
+.chap-sayt>button{
+    width: 120px;
+    height: 30px;
+    font-size: 14px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: 1px solid;
+    border-bottom: 1px;
+    border-top: 1px;
+    margin-left: -10px;
+    border-left: 1px;
+    border-right: 1px;
+    background-color: rgb(0, 0, 255);
+    color: #fff;
+}
+
+.grem{
+    display: none;
+}
+
+}
